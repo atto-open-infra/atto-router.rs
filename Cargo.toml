@@ -1,0 +1,11 @@
+[package]
+name = "atto-router"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+atto-discovery = { git = "https://github.com/atto-open-infra/atto-discovery.rs.git", rev = "49ba6fcfc2af63566e6e04d88af2dbf244b292e5" }
+atto-object-store = { git = "https://github.com/atto-open-infra/atto-object-store.rs.git", rev = "401689d9b568f9afca3654e0006a25e2abb3cc9c" }
+[dev-dependencies]
+atto-fencing = { git = "https://github.com/atto-open-infra/atto-fencing.rs.git", rev = "503abd0f3f53f48993d4e1487af89aaedece08df" }
